@@ -1,14 +1,6 @@
-<div align="center">
-
-</div>
-<div>
-  <img src="https://github-readme-stats.vercel.app/api?username=KLOPEZO&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KLOPEZO&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
-  
-</div>
 
 # 💫 About Me:
-Soy estudiante de **Ingeniería de Sistemas**, apasionado por la tecnología, el desarrollo de software y la exploración de nuevas soluciones. Actualmente enfoco mi aprendizaje en **Python, Machine Learning y Linux**, mientras fortalezco mis conocimientos en estructuras de datos, redes y desarrollo de aplicaciones. Me interesa especialmente el mundo de la ciberseguridad, la administración de sistemas y la inteligencia artificial. Disfruto experimentar con diferentes tecnologías, trabajar en proyectos prácticos y comprender cómo funcionan las cosas desde sus fundamentos. Este espacio reúne mis proyectos, experimentos y avances como desarrollador en constante aprendizaje.
+I am a **Systems Engineering student** passionate about technology, software development, and exploring innovative solutions. I am currently focused on expanding my knowledge of **Python, Machine Learning, and Linux**, while strengthening my foundations in data structures, computer networks, and application development. I am particularly interested in cybersecurity, system administration, and artificial intelligence. I enjoy experimenting with different technologies, building practical projects, and understanding how things work under the hood. This GitHub profile is a collection of my projects, experiments, and progress as a continuously learning developer.
 
 
 # 💻 Tech Stack:
