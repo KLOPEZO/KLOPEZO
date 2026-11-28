@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+Soy estudiante de **Ingeniería de Sistemas**, apasionado por la tecnología, el desarrollo de software y la exploración de nuevas soluciones. Actualmente enfoco mi aprendizaje en **Python, Machine Learning y Linux**, mientras fortalezco mis conocimientos en estructuras de datos, redes y desarrollo de aplicaciones. Me interesa especialmente el mundo de la ciberseguridad, la administración de sistemas y la inteligencia artificial. Disfruto experimentar con diferentes tecnologías, trabajar en proyectos prácticos y comprender cómo funcionan las cosas desde sus fundamentos. Este espacio reúne mis proyectos, experimentos y avances como desarrollador en constante aprendizaje.
 
-<!--
-**KLOPEZO/KLOPEZO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=KLOPEZO&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=KLOPEZO&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=KLOPEZO&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[![](https://komarev.com/ghpvc/?username=KLOPEZO&icon=7&color=4)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
